@@ -1,0 +1,26 @@
+import "./globals.css";
+import Providers from "@/components/Providers";
+
+export const metadata = {
+  title: "Research AI — Deep research, beautifully distilled",
+  description:
+    "Multi-agent research pipeline: search, read, write and review in one pass.",
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body>
+        <Providers>{children}</Providers>
+      </body>
+    </html>
+  );
+}

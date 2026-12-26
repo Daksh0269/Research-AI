@@ -1,0 +1,20 @@
+{
+  "name": "research-ai-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.17.0",
+    "lucide-react": "^1.96.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-markdown": "^10.1.0",
+    "react-redux": "^9.3.3",
+    "remark-gfm": "^4.0.1"
+  }
+}
